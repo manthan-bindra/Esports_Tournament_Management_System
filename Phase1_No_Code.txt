@@ -1,1 +1,0 @@
-Phase 1 is a case study and requirements document. It defines the system scope, entities, relationships, and business rules. It does not contain executable code.
